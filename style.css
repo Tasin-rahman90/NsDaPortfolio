@@ -1,0 +1,71 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+/* navbar */
+.custom-nav{
+    background: #111827;
+}
+
+/* banner */
+.banner-img{
+    height: 80vh;
+    object-fit: cover;
+}
+
+/* mission */
+.mission{
+    background: #f4f4f4;
+}
+
+.box{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* services */
+.service-card{
+    transition: 0.3s;
+}
+
+.service-card:hover{
+    transform: translateY(-5px);
+}
+
+/* feedback */
+.feedback{
+    background: #f8f9fa;
+}
+
+
+
+.page-title{
+    background: #e5e7eb;
+}
+
+.clients{
+    background: #f8f9fa;
+}
+
+.progress{
+    height: 25px;
+}
+
+
+
+
+/* education */
+.education{
+    background: #f8f9fa;
+}
+
+/* experience */
+.experience{
+    background: #eef2ff;
+}
+
+.card{
+    border: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
